@@ -2,6 +2,19 @@ Problems/ limitations with current text.
 
 You cannot do hit testing on current Text. That is, given an x-y coordinate on a screen of text, which presumably represents a mouse click location, you cannot get the offset into the characters at that x,y.  This is a necessary part of writing a rich text editor. There are other issues around LineBreakMeasurer (not present!) but this one alone is a enough to scuttle our effort. 
 
+START UPDATE ! :
+
+Many thanks to a reader who pointed out that you can do hit testing on the Text node, which is true. I see I am not being clear enough here in expressing the nature of the limitation. (This is just a makeshift free, public place to do a brain dump over a certain thread in a certain user group.)
+
+Here are a couple of bug reports which discuss the same issue we are having and which best provide the background I left out:
+
+https://bugs.openjdk.java.net/browse/JDK-8092278
+and 
+https://bugs.openjdk.java.net/browse/JDK-8090775
+
+
+END UPDATE !
+
 Since it's not provided in the API then another approach is to get access to the glyphs or graphemes (a term of art, meaning roughly, the aggregate glyphs which constitute a character as perceived by the user for example, a U -glyph one and its um-let -glyph two ). With access to those, you can try to compute the offset by summing the glyphs in a glyph vector from, say, the start of the line. 
 
 Unfortunately none of that is available either and anyway it's already a harder problem than most consumers (developers) of JavaFX would want to deal with. 
