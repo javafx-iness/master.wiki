@@ -29,7 +29,7 @@ If we made the heroic effort to create an independent text library, the likely c
 
 1) It's clearly a level of effort which would require many people working full time. And not just people, but experts. People make a living of being programming experts in all things text, text layout and font, glyph, rasterizer etc. It's the central programming activity of their careers. None of us (I assume) are such a thing nor is any of us looking for second career path.
 
-2) It's requires perpetual effort of the above type programmers. For example, since I first posted to the javafx mailing list, I have learned that libraries named Harfbuzz and to a lesser extent Pango are the defacto standards for text / glyph rendering and all of Java. Harfbuzz is continually being improved and each release on their part necessitates a corresponding integration effort on the part of Java. So the Harfbuzz libraries which are in JavaFX 9 are not the same as the ones which will be in JavaFX 10. So the job's never done. 
+2) It's requires perpetual effort of the above type programmers. For example, since I first posted to the javafx mailing list, I have learned that libraries named Harfbuzz and to a lesser extent Pango are the defacto standards for text / glyph rendering for Java. Harfbuzz is continually being improved and each release on their part necessitates a corresponding integration effort on the part of Java. So the Harfbuzz libraries which are in JavaFX 9 are not the same as the ones which will be in JavaFX 10. So the job's never done. 
 
 So even though what we want requires merely the publicizing of existing code by Oracle, unless we get them to do it, our best efforts will amount to only a potentially incompatible fork.
 
