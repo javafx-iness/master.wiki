@@ -43,4 +43,6 @@ These kinds of efforts can be integrated into JavaFX or alternatively they can p
 
 And as far as I can see, that's where we are. 
 
+I hope this serves to clarify the situation with text in java for those who are feeling its limitations but are not sure what their position as devs wrt to Java text is, what previous devs have done or requested in this area and what a potential improvement of board position wrt to Java text would require. These are all things I struggled to get clear about for quite a little while. 
+
 
