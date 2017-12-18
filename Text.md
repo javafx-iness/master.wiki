@@ -29,23 +29,17 @@ If we made the heroic effort to create an independent text library, the likely c
 
 1) It's clearly a level of effort which would require many people working full time. And not just people, but experts. People make a living of being programming experts in all things text, text layout and font, glyph, rasterizer etc. It's the central programming activity of their careers. None of us (I assume) are such a thing nor is any of us looking for second career path.
 
-2) It's requires perpetual effort of the above type programmers. For example, since I first posted to the javafx mailing list, I have learned that libraries named Harfbuzz and to a lesser extent Pango are the defacto standards for text / glyph rendering and all of Java is either using it now or moving or trying to move to it, in the case of awt.text. It is the renderer for all of Linux and even Apple is looking to switch to it. I don't know to what extent Microsoft is utilizing it, but their lawyers have them referencing it in their licensing section for Windows 10 so it's in there to some extent. 
+2) It's requires perpetual effort of the above type programmers. For example, since I first posted to the javafx mailing list, I have learned that libraries named Harfbuzz and to a lesser extent Pango are the defacto standards for text / glyph rendering and all of Java. Harfbuzz is continually being improved and each release on their part necessitates a corresponding integration effort on the part of Java. So the Harfbuzz libraries which are in JavaFX 9 are not the same as the ones which will be in JavaFX 10. So the job's never done. 
 
-There was a discussion of rewriting even the awt.text to use it but I don't know if that actually happened or not. I could try to figure it out from the OpenJDK I suppose.
-
-The point here is what would be needed is a JNI bridge to Harfbuzz/Pango, but wait! that is just what is in JavaFX already! What's more, Harfbuzz, like any good library is continually being improved and each release on their part necessitates a corresponding integration effort on the part of Java. So the Harfbuzz libraries which are in JavaFX 9 are not the same as the ones which will be in JavaFX 10. So the job's never done. 
-
-Even though what we want requires merely the publicizing of existing code by Oracle, unless we get them to do it, our best efforts will amount to only a potentially incompatible fork.
+So even though what we want requires merely the publicizing of existing code by Oracle, unless we get them to do it, our best efforts will amount to only a potentially incompatible fork.
 
 
 
 
 
-So overall, our situation is this: we are not the gentle case of some devs wanting X widget in Java but there is no X widget so we ourselves write X widget and later it's taken up by the community and maybe even integrated into JavaFX. Examples of this are charting libraries and other efforts which were around Swing. 
+Overall, our situation is this: we are not the gentle case of some devs wanting X widget in Java but there is no X widget so we ourselves write X widget and later it's taken up by the community and maybe even integrated into JavaFX. Examples of this are charting libraries and other efforts which were around Swing. 
 
-These efforts can be integrated into JavaFX or they can peacefully coexist as external libraries. Even though our issue could be framed starting with the words "JavaFX lacks an API for..." it is NOT a mere addition to the existing API we want, it requires a fork.
-
-Instead, our case would require an effort of the sort put forward to produce Marlin, the AA engine used in Java written by  L. Bourgès:  https://java.developpez.com/interview/laurent-bourges/.  
+These kinds of efforts can be integrated into JavaFX or alternatively they can peacefully coexist as external libraries. Even though our issue could be framed starting with the words "JavaFX lacks an API for..." it is NOT a mere addition to the existing API we want, it requires a fork. Our case would require an effort of the sort put forward to produce Marlin, the AA engine used in Java written by  L. Bourgès:  https://java.developpez.com/interview/laurent-bourges/.  
 
 And as far as I can see, that's where we are. 
 
