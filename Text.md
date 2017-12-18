@@ -33,22 +33,18 @@ There was a discussion of rewriting even the awt.text to use it but I don't know
 
 The point here is what would be needed is a JNI bridge to Harfbuzz/Pango, but wait! that is just what is in JavaFX already! What's more, Harfbuzz, like any good library is continually being improved and each release on their part necessitates a corresponding integration effort on the part of Java. So the Harfbuzz libraries which are in JavaFX 9 are not the same as the ones which will be in JavaFX 10. So the job's never done. 
 
+Even though what we want requires merely the publicizing of existing code by Oracle, unless we get them to do it, our best efforts will amount to only a potentially incompatible fork.
 
 
 
 
-So overall, our situation is this: we are not the usual case of some devs wanting X widget in Java but there is no X widget so we ourselves write X widget and later it's taken up by the community and maybe even integrated into JavaFX. Examples of this are charting libraries and other efforts which were around Swing. 
 
-Even though our issue could be framed starting with the words "JavaFX lacks an API for..." it is NOT a mere addition to the existing API we want, it is more precisely a fork so long as Oracle goes one way and we (try to) go another. 
+So overall, our situation is this: we are not the gentle case of some devs wanting X widget in Java but there is no X widget so we ourselves write X widget and later it's taken up by the community and maybe even integrated into JavaFX. Examples of this are charting libraries and other efforts which were around Swing. 
 
-Suggestions we just collectively roll up our sleeves and make a contribution are therefore somewhat misguided and mischaracterize the effort, ongoing commitment and true nature of the proposed changes. 
+These efforts can be integrated into JavaFX or they can peacefully coexist as external libraries. Even though our issue could be framed starting with the words "JavaFX lacks an API for..." it is NOT a mere addition to the existing API we want, it requires a fork.
 
-I personally at this point see no way forward. I have never been able to elicit much of anything in the way of a discussion as to why certain decisions are made in Java and if a large number of other devs hadn't chimed in on my thread with +1s, I wouldn't even know that Oracle has no plans to make any changes.
+Instead, our case would require an effort of the sort put forward to produce Marlin, the AA engine used in Java written by  L. Bourgès:  https://java.developpez.com/interview/laurent-bourges/.  
 
-Thanks to those other javafx mailing list participants, we know have absolutely critical knowledge and I am very grateful for that, even if the news is only bad.
-
-Unfortunately it appears that we will have to "go native" and leave JavaFX behind. I haven't stopped thinking about this problem and there may be more than one way to skin this cat, but right now, that is where I am at. 
-
-I have made my reasoning as clear as I can and I would love a rebuttal which shows me why I am  just wrong here. 
+And as far as I can see, that's where we are. 
 
 
