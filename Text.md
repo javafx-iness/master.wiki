@@ -4,7 +4,7 @@ You cannot do hit testing on current Text. That is, given an x-y coordinate on a
 
 START UPDATE ! :
 
-Many thanks to a reader who pointed out that you can do hit testing on the Text node, which is true. I see I am not being clear enough here in expressing the nature of the limitation. (This is just a makeshift free, public place to do a brain dump over a certain thread in a certain user group.)
+Many thanks to a reader who pointed out that you can do hit testing on the Text node, which is true. I see I am not being clear enough here in expressing the nature of the limitation. 
 
 Here are a couple of bug reports which discuss the same issue we are having and which best provide the background I left out:
 
