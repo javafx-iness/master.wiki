@@ -9,7 +9,9 @@ Many thanks to a reader who pointed out that you can do hit testing on the Text 
 Here are a couple of bug reports which discuss the same issue we are having and which best provide the background I left out:
 
 https://bugs.openjdk.java.net/browse/JDK-8092278
+
 and 
+
 https://bugs.openjdk.java.net/browse/JDK-8090775
 
 
