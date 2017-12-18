@@ -17,9 +17,9 @@ https://bugs.openjdk.java.net/browse/JDK-8090775
 
 END UPDATE !
 
-Since it's not provided in the API then another approach is to get access to the glyphs or graphemes (a term of art, meaning roughly, the aggregate glyphs which constitute a character as perceived by the user for example, a U -glyph one and its um-let -glyph two ). With access to those, you can try to compute the offset by summing the glyphs in a glyph vector from, say, the start of the line. 
+Since it's not provided in the API then another approach is needed. We could try to get access to the glyphs or graphemes (a term of art, meaning roughly, the aggregate glyphs which constitute a character as perceived by the user for example, a U -glyph one and its um-let -glyph two ). With access to those, you can then try to compute the offset by summing the glyphs in a glyph vector from, say, the start of the line. 
 
-Unfortunately none of that is available either and anyway it's already a harder problem than most consumers (developers) of JavaFX would want to deal with. 
+Unfortunately none of that is available either. Also note that it's already a harder problem than most consumers (developers) of JavaFX would want to deal with. 
 
 The missing information is available in the com.sun packages, but those packages are inaccessible to devs. Oracle in the form of Oracle developers on the javafx mailing list, has indicated that it has no intention of exposing these missing methods as APIs in the future. 
 
